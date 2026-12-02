@@ -36,7 +36,6 @@ Carta completa de Smithers Restaurant: primeros, segundos, hamburguesas y postre
 
 | Plato | Precio |
 |---|---|
-| Pizza — 4 quesos, pepperoni, pollo BBQ, jamón | 12,50 € |
 | Filete de contramuslo de pollo marinado con arroz y salsa teriyaki | 10,00 € |
 | Pechuga de pollo a la plancha con patatas fritas o ensalada | 9,50 € |
 | Pechuga de pollo empanada con patatas fritas o ensalada | 10,00 € |
