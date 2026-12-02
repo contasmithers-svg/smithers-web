@@ -103,7 +103,7 @@ Todos los platos de la carta disponibles también para llevar. Precios en euros.
 | Filete de contramuslo de pollo marinado con arroz y salsa teriyaki | 10,00€ |
 | Pechuga de pollo a la plancha con patatas fritas o ensalada | 9,50€ |
 | Pechuga de pollo empanada con patatas fritas o ensalada | 10,00€ |
-| Wok de cerdo thai con verduras al grill y crema de boniato | 10,50€ |
+| Wok de cerdo thai con verduras y crema de boniato | 10,50€ |
 | Chipirones a la andaluza con patatas fritas y alioli | 10,50€ |
 | Atún rojo yellowfin con tomate a la riojana y patatas horneadas | 12,50€ |
 | Albóndigas caseras con patatas fritas y arroz blanco | 9,50€ |
@@ -173,7 +173,7 @@ Disponible de lunes a viernes de 13:00 a 16:00.
 - Filete de contramuslo de pollo marinado con arroz y salsa teriyaki
 - Pechuga de pollo a la plancha con patatas fritas o ensalada
 - Pechuga de pollo empanada con patatas fritas o ensalada
-- Wok de cerdo thai con verduras al grill y crema de boniato
+- Wok de cerdo thai con verduras y crema de boniato
 - Chipirones a la andaluza con patatas fritas y alioli
 - Atún rojo yellowfin con tomate a la riojana y patatas horneadas
 - Albóndigas caseras con patatas fritas y arroz
@@ -214,7 +214,7 @@ Disponible de lunes a viernes de 13:00 a 16:00 (solo mediodía).
 3. **Contramuslo de pollo marinado** — con arroz, gyozas de verduras y salsa teriyaki
 4. **Costillas de cerdo asadas** — con salsa hoisin/miel, patatas fritas y ensalada de col americana
 5. **Secreto de cerdo** — con puré de patatas, verduras, salsa chimichurri y ensalada con vinagreta César y croutons
-6. **Wok de cerdo thai** — con verduras al grill, crema de boniato y arroz
+6. **Wok de cerdo thai** — con verduras, crema de boniato y arroz
 7. **Hamburguesa brioche de pulled pork barbacoa** — con ensalada de col americana y patatas fritas
 8. **Hamburguesa brioche de pollo teriyaki** — con mayonesa de sriracha (pica un poco), lechuga y patatas fritas
 

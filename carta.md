@@ -39,7 +39,7 @@ Carta completa de Smithers Restaurant: primeros, segundos, hamburguesas y postre
 | Filete de contramuslo de pollo marinado con arroz y salsa teriyaki | 10,00 € |
 | Pechuga de pollo a la plancha con patatas fritas o ensalada | 9,50 € |
 | Pechuga de pollo empanada con patatas fritas o ensalada | 10,00 € |
-| Wok de cerdo thai con verduras al grill y crema de boniato | 10,50 € |
+| Wok de cerdo thai con verduras y crema de boniato | 10,50 € |
 | Chipirones a la andaluza con patatas fritas y alioli | 10,50 € |
 | Atún rojo yellowfin con tomate a la riojana y patatas horneadas | 12,50 € |
 | Albóndigas caseras con patatas fritas y arroz blanco | 9,50 € |
