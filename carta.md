@@ -16,7 +16,7 @@ Carta completa de Smithers Restaurant: primeros, segundos, hamburguesas y postre
 |---|---|
 | Cuchara del día | 7,00 € |
 | Gyozas de verduras con salsa teriyaki | 7,00 € |
-| Chicharrón de Cádiz casero tonnato con alcaparras | 8,50 € |
+| Chicharrón de Cádiz casero tonnato con pimentón | 8,50 € |
 | Arroz a la cubana | 7,00 € |
 | Risotto de hongos y setas | 9,00 € |
 | Arroz negro con alioli | 9,00 € |
