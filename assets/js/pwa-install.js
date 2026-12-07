@@ -1,12 +1,15 @@
 /* Banner "Instalar app" de Smithers (debajo del menú, bien visible).
-   - Android/Chrome/Edge (y escritorio): el botón lanza la instalación nativa.
-   - iPhone/iPad (Safari): muestra una miniguía (Compartir -> Añadir a pantalla de inicio).
+   - Aparece SIEMPRE en el móvil (iOS y Android) y, en escritorio, cuando el
+     navegador indica que la web es instalable.
+   - El botón "Instalar app":
+       * Android/Chrome/Edge/escritorio: lanza la instalación nativa si el
+         navegador lo ofrece; si no, muestra los pasos manuales.
+       * iPhone/iPad (Safari): muestra la guía (Compartir -> Añadir a pantalla de inicio).
    - No aparece si la app ya está instalada, y se puede cerrar (no reaparece en 7 días).
    Sin scripts en línea ni estilos externos, para respetar la CSP del sitio. */
 (function () {
   'use strict';
 
-  // Registrar el service worker (habilita la instalación y el uso offline básico).
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', function () {
       navigator.serviceWorker.register('/sw.js').catch(function () {});
@@ -19,10 +22,13 @@
   }
   if (isStandalone()) return; // ya instalada
 
-  var isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) ||
+  var ua = navigator.userAgent || '';
+  var isIOS = /iphone|ipad|ipod/i.test(ua) ||
               (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var isAndroid = /android/i.test(ua);
+  var isMobile = isIOS || isAndroid;
 
-  var DISMISS_KEY = 'pwaInstallDismissed';
+  var DISMISS_KEY = 'smInstallHidden_v3';
   function recentlyDismissed() {
     try {
       var t = localStorage.getItem(DISMISS_KEY);
@@ -34,7 +40,7 @@
   }
 
   var deferredPrompt = null;
-  var styleEl = null, banner = null, iosSheet = null;
+  var styleEl = null, banner = null, sheet = null;
 
   function injectStyles() {
     if (styleEl) return;
@@ -52,9 +58,9 @@
       '.sm-banner .sm-x{flex:0 0 auto;background:none;border:0;color:inherit;cursor:pointer;',
       'font-size:24px;line-height:1;opacity:.7;padding:0 2px;}',
       '.sm-banner .sm-x:hover{opacity:1;}',
-      '.sm-ios-sheet{background:#F0E4D2;color:#1A281A;border-bottom:2px solid #1A281A;',
+      '.sm-sheet{background:#F0E4D2;color:#1A281A;border-bottom:2px solid #1A281A;',
       'padding:14px 18px;font-family:inherit;font-size:14px;line-height:1.5;}',
-      '.sm-ios-sheet b{font-weight:700;}',
+      '.sm-sheet b{font-weight:700;}',
       '@media(max-width:560px){.sm-banner .sm-txt span{display:none;}.sm-banner{gap:10px;padding:10px 12px;}',
       '.sm-banner .sm-btn{padding:9px 14px;font-size:14px;}}',
       '.sm-hidden{display:none !important;}'
@@ -74,10 +80,7 @@
     banner.setAttribute('aria-label', 'Instalar la app de Smithers');
 
     var ic = document.createElement('img');
-    ic.className = 'sm-ic';
-    ic.src = '/icon-192.png?v=2';
-    ic.alt = '';
-    ic.setAttribute('aria-hidden', 'true');
+    ic.className = 'sm-ic'; ic.src = '/icon-192.png?v=2'; ic.alt = ''; ic.setAttribute('aria-hidden', 'true');
 
     var txt = document.createElement('div');
     txt.className = 'sm-txt';
@@ -85,38 +88,32 @@
                     '<span>Acceso directo desde tu móvil, como una app.</span>';
 
     var btn = document.createElement('button');
-    btn.className = 'sm-btn';
-    btn.type = 'button';
-    btn.textContent = 'Instalar app';
+    btn.className = 'sm-btn'; btn.type = 'button'; btn.textContent = 'Instalar app';
 
     var x = document.createElement('button');
-    x.className = 'sm-x';
-    x.type = 'button';
-    x.setAttribute('aria-label', 'Cerrar');
-    x.textContent = '×';
+    x.className = 'sm-x'; x.type = 'button'; x.setAttribute('aria-label', 'Cerrar'); x.textContent = '×';
 
-    banner.appendChild(ic);
-    banner.appendChild(txt);
-    banner.appendChild(btn);
-    banner.appendChild(x);
+    banner.appendChild(ic); banner.appendChild(txt); banner.appendChild(btn); banner.appendChild(x);
 
     var mp = mountPoint();
     mp.insertBefore(banner, mp.firstChild);
 
-    x.addEventListener('click', function () {
-      hideAll();
-      markDismissed();
-    });
+    x.addEventListener('click', function () { hideAll(); markDismissed(); });
 
     btn.addEventListener('click', function () {
       if (deferredPrompt) {
         deferredPrompt.prompt();
-        deferredPrompt.userChoice.then(function () {
-          deferredPrompt = null;
-          hideAll();
-        });
+        deferredPrompt.userChoice.then(function () { deferredPrompt = null; hideAll(); });
       } else if (isIOS) {
-        toggleIosSheet();
+        toggleSheet(
+          'Para instalar la app en tu iPhone:<br>' +
+          '1) Pulsa <b>Compartir</b> (el icono con la flecha hacia arriba, en la barra de Safari).<br>' +
+          '2) Elige <b>«Añadir a pantalla de inicio»</b>.');
+      } else {
+        toggleSheet(
+          'Para instalar la app:<br>' +
+          '1) Abre el <b>menú del navegador</b> (los <b>tres puntos</b> ⋮, arriba a la derecha).<br>' +
+          '2) Pulsa <b>«Instalar aplicación»</b> o <b>«Añadir a pantalla de inicio»</b>.');
       }
     });
   }
@@ -128,23 +125,20 @@
   }
   function hideAll() {
     if (banner) banner.classList.add('sm-hidden');
-    if (iosSheet) iosSheet.classList.add('sm-hidden');
+    if (sheet) sheet.classList.add('sm-hidden');
   }
 
-  function toggleIosSheet() {
-    if (!iosSheet) {
-      iosSheet = document.createElement('div');
-      iosSheet.className = 'sm-ios-sheet';
-      iosSheet.innerHTML =
-        'Para instalar la app en tu iPhone:<br>' +
-        '1) Pulsa <b>Compartir</b> (el icono con la flecha hacia arriba, en la barra de Safari).<br>' +
-        '2) Elige <b>«Añadir a pantalla de inicio»</b>.';
-      banner.parentNode.insertBefore(iosSheet, banner.nextSibling);
+  function toggleSheet(html) {
+    if (!sheet) {
+      sheet = document.createElement('div');
+      sheet.className = 'sm-sheet';
+      banner.parentNode.insertBefore(sheet, banner.nextSibling);
     }
-    iosSheet.classList.toggle('sm-hidden');
+    sheet.innerHTML = html;
+    sheet.classList.toggle('sm-hidden');
   }
 
-  // Android/escritorio: el navegador avisa cuando es instalable.
+  // Captura el aviso del navegador (Android/escritorio) para la instalación nativa.
   window.addEventListener('beforeinstallprompt', function (e) {
     e.preventDefault();
     deferredPrompt = e;
@@ -152,15 +146,11 @@
   });
 
   window.addEventListener('appinstalled', function () {
-    deferredPrompt = null;
-    hideAll();
-    markDismissed();
+    deferredPrompt = null; hideAll(); markDismissed();
   });
 
-  // iPhone/iPad: no hay aviso del navegador; mostramos el banner tras un momento.
-  if (isIOS) {
-    window.addEventListener('load', function () {
-      setTimeout(showBanner, 1200);
-    });
+  // En el móvil mostramos el banner siempre (poco después de cargar).
+  if (isMobile) {
+    window.addEventListener('load', function () { setTimeout(showBanner, 1000); });
   }
 })();
