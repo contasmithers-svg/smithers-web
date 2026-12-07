@@ -30,6 +30,10 @@
 /cookies.js
   Cache-Control: public, max-age=0, must-revalidate
 
+# Service worker: revalidar siempre para que una actualizacion llegue al instante.
+/sw.js
+  Cache-Control: public, max-age=0, must-revalidate
+
 # === SEO ===
 # Manifest PWA: tipo correcto para navegadores y crawlers
 /site.webmanifest
