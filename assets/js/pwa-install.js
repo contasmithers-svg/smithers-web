@@ -105,9 +105,14 @@
         deferredPrompt.prompt();
         deferredPrompt.userChoice.then(function () { deferredPrompt = null; hideAll(); });
       } else if (isIOS) {
+        var shareSvg = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" ' +
+          'stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ' +
+          'style="vertical-align:-6px;margin:0 3px;" aria-hidden="true">' +
+          '<path d="M12 3v12"/><path d="M8 7l4-4 4 4"/>' +
+          '<path d="M7 10H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7a2 2 0 0 0-2-2h-1"/></svg>';
         toggleSheet(
           'Para instalar la app en tu iPhone:<br>' +
-          '1) Pulsa <b>Compartir</b> (el icono con la flecha hacia arriba, en la barra de Safari).<br>' +
+          '1) Pulsa el botón <b>Compartir</b> ' + shareSvg + ' (en la barra de Safari, abajo).<br>' +
           '2) Elige <b>«Añadir a pantalla de inicio»</b>.');
       } else {
         toggleSheet(
