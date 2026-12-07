@@ -80,7 +80,7 @@
     banner.setAttribute('aria-label', 'Instalar la app de Smithers');
 
     var ic = document.createElement('img');
-    ic.className = 'sm-ic'; ic.src = '/icon-192.png?v=2'; ic.alt = ''; ic.setAttribute('aria-hidden', 'true');
+    ic.className = 'sm-ic'; ic.src = '/icon-192.png?v=3'; ic.alt = ''; ic.setAttribute('aria-hidden', 'true');
 
     var txt = document.createElement('div');
     txt.className = 'sm-txt';
