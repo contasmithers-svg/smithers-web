@@ -1,8 +1,6 @@
-/* Botón "Instalar app" de Smithers.
-   - Android/Chrome/Edge (y escritorio): captura el evento del navegador y lanza
-     la instalación nativa al pulsar el botón.
-   - iPhone/iPad (Safari): Apple no permite instalación automática, así que el
-     botón muestra una miniguía (Compartir -> Añadir a pantalla de inicio).
+/* Banner "Instalar app" de Smithers (debajo del menú, bien visible).
+   - Android/Chrome/Edge (y escritorio): el botón lanza la instalación nativa.
+   - iPhone/iPad (Safari): muestra una miniguía (Compartir -> Añadir a pantalla de inicio).
    - No aparece si la app ya está instalada, y se puede cerrar (no reaparece en 7 días).
    Sin scripts en línea ni estilos externos, para respetar la CSP del sitio. */
 (function () {
@@ -36,61 +34,86 @@
   }
 
   var deferredPrompt = null;
-  var styleEl = null, bar = null, iosSheet = null;
+  var styleEl = null, banner = null, iosSheet = null;
 
   function injectStyles() {
     if (styleEl) return;
     styleEl = document.createElement('style');
     styleEl.textContent = [
-      '.sm-install{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;z-index:2147483000;',
-      'display:flex;align-items:center;gap:6px;background:#1A281A;color:#F0E4D2;font-family:inherit;',
-      'font-size:15px;font-weight:600;padding:10px 10px 10px 16px;border-radius:999px;',
-      'box-shadow:0 6px 24px rgba(0,0,0,.28);max-width:calc(100vw - 24px);}',
-      '.sm-install button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;}',
-      '.sm-install .sm-cta{display:flex;align-items:center;gap:8px;padding:2px 4px;}',
-      '.sm-install .sm-close{font-size:22px;line-height:1;opacity:.7;padding:0 8px;}',
-      '.sm-ios{position:fixed;left:50%;transform:translateX(-50%);bottom:76px;z-index:2147483000;',
-      'background:#F0E4D2;color:#1A281A;border:2px solid #1A281A;border-radius:14px;padding:16px 16px 14px;',
-      'max-width:calc(100vw - 24px);width:320px;font-family:inherit;font-size:14px;line-height:1.45;',
-      'box-shadow:0 6px 24px rgba(0,0,0,.28);}',
-      '.sm-ios b{font-weight:700;}',
-      '.sm-ios .sm-ios-close{position:absolute;top:4px;right:12px;font-size:22px;cursor:pointer;opacity:.6;}',
+      '.sm-banner{display:flex;align-items:center;gap:14px;background:#1A281A;color:#F0E4D2;',
+      'padding:12px 18px;font-family:inherit;box-shadow:inset 0 -1px 0 rgba(240,228,210,.15);}',
+      '.sm-banner .sm-ic{width:44px;height:44px;border-radius:50%;flex:0 0 auto;background:#F0E4D2;}',
+      '.sm-banner .sm-txt{flex:1 1 auto;min-width:0;line-height:1.25;}',
+      '.sm-banner .sm-txt strong{display:block;font-size:16px;font-weight:700;}',
+      '.sm-banner .sm-txt span{display:block;font-size:13px;opacity:.85;}',
+      '.sm-banner .sm-btn{flex:0 0 auto;background:#F0E4D2;color:#1A281A;border:0;cursor:pointer;',
+      'font:inherit;font-weight:700;font-size:15px;padding:10px 18px;border-radius:999px;white-space:nowrap;}',
+      '.sm-banner .sm-btn:hover{background:#fff;}',
+      '.sm-banner .sm-x{flex:0 0 auto;background:none;border:0;color:inherit;cursor:pointer;',
+      'font-size:24px;line-height:1;opacity:.7;padding:0 2px;}',
+      '.sm-banner .sm-x:hover{opacity:1;}',
+      '.sm-ios-sheet{background:#F0E4D2;color:#1A281A;border-bottom:2px solid #1A281A;',
+      'padding:14px 18px;font-family:inherit;font-size:14px;line-height:1.5;}',
+      '.sm-ios-sheet b{font-weight:700;}',
+      '@media(max-width:560px){.sm-banner .sm-txt span{display:none;}.sm-banner{gap:10px;padding:10px 12px;}',
+      '.sm-banner .sm-btn{padding:9px 14px;font-size:14px;}}',
       '.sm-hidden{display:none !important;}'
     ].join('');
     document.head.appendChild(styleEl);
   }
 
-  function buildBar() {
+  function mountPoint() {
+    return document.getElementById('main-content') || document.querySelector('main') || document.body;
+  }
+
+  function buildBanner() {
     injectStyles();
-    bar = document.createElement('div');
-    bar.className = 'sm-install';
+    banner = document.createElement('div');
+    banner.className = 'sm-banner';
+    banner.setAttribute('role', 'region');
+    banner.setAttribute('aria-label', 'Instalar la app de Smithers');
 
-    var cta = document.createElement('button');
-    cta.className = 'sm-cta';
-    cta.type = 'button';
-    cta.innerHTML = '<span aria-hidden="true">📲</span><span>Instalar app</span>';
+    var ic = document.createElement('img');
+    ic.className = 'sm-ic';
+    ic.src = '/icon-192.png?v=2';
+    ic.alt = '';
+    ic.setAttribute('aria-hidden', 'true');
 
-    var close = document.createElement('button');
-    close.className = 'sm-close';
-    close.type = 'button';
-    close.setAttribute('aria-label', 'Cerrar');
-    close.textContent = '×';
+    var txt = document.createElement('div');
+    txt.className = 'sm-txt';
+    txt.innerHTML = '<strong>Instala la app de Smithers</strong>' +
+                    '<span>Acceso directo desde tu móvil, como una app.</span>';
 
-    bar.appendChild(cta);
-    bar.appendChild(close);
-    document.body.appendChild(bar);
+    var btn = document.createElement('button');
+    btn.className = 'sm-btn';
+    btn.type = 'button';
+    btn.textContent = 'Instalar app';
 
-    close.addEventListener('click', function () {
-      hideBar();
+    var x = document.createElement('button');
+    x.className = 'sm-x';
+    x.type = 'button';
+    x.setAttribute('aria-label', 'Cerrar');
+    x.textContent = '×';
+
+    banner.appendChild(ic);
+    banner.appendChild(txt);
+    banner.appendChild(btn);
+    banner.appendChild(x);
+
+    var mp = mountPoint();
+    mp.insertBefore(banner, mp.firstChild);
+
+    x.addEventListener('click', function () {
+      hideAll();
       markDismissed();
     });
 
-    cta.addEventListener('click', function () {
+    btn.addEventListener('click', function () {
       if (deferredPrompt) {
         deferredPrompt.prompt();
         deferredPrompt.userChoice.then(function () {
           deferredPrompt = null;
-          hideBar();
+          hideAll();
         });
       } else if (isIOS) {
         toggleIosSheet();
@@ -98,29 +121,25 @@
     });
   }
 
-  function showBar() {
+  function showBanner() {
     if (recentlyDismissed()) return;
-    if (!bar) buildBar();
-    bar.classList.remove('sm-hidden');
+    if (!banner) buildBanner();
+    banner.classList.remove('sm-hidden');
   }
-  function hideBar() {
-    if (bar) bar.classList.add('sm-hidden');
+  function hideAll() {
+    if (banner) banner.classList.add('sm-hidden');
     if (iosSheet) iosSheet.classList.add('sm-hidden');
   }
 
   function toggleIosSheet() {
     if (!iosSheet) {
       iosSheet = document.createElement('div');
-      iosSheet.className = 'sm-ios';
+      iosSheet.className = 'sm-ios-sheet';
       iosSheet.innerHTML =
-        '<span class="sm-ios-close" role="button" aria-label="Cerrar">×</span>' +
         'Para instalar la app en tu iPhone:<br>' +
         '1) Pulsa <b>Compartir</b> (el icono con la flecha hacia arriba, en la barra de Safari).<br>' +
         '2) Elige <b>«Añadir a pantalla de inicio»</b>.';
-      document.body.appendChild(iosSheet);
-      iosSheet.querySelector('.sm-ios-close').addEventListener('click', function () {
-        iosSheet.classList.add('sm-hidden');
-      });
+      banner.parentNode.insertBefore(iosSheet, banner.nextSibling);
     }
     iosSheet.classList.toggle('sm-hidden');
   }
@@ -129,19 +148,19 @@
   window.addEventListener('beforeinstallprompt', function (e) {
     e.preventDefault();
     deferredPrompt = e;
-    showBar();
+    showBanner();
   });
 
   window.addEventListener('appinstalled', function () {
     deferredPrompt = null;
-    hideBar();
+    hideAll();
     markDismissed();
   });
 
-  // iPhone/iPad: no hay aviso del navegador; mostramos el botón tras un momento.
+  // iPhone/iPad: no hay aviso del navegador; mostramos el banner tras un momento.
   if (isIOS) {
     window.addEventListener('load', function () {
-      setTimeout(showBar, 1500);
+      setTimeout(showBanner, 1200);
     });
   }
 })();
