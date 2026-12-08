@@ -32,3 +32,7 @@
 /bocadillos.html /entre-panes 301
 /reservation.html /reservas 301
 /index / 301
+# Catering y comidas de empresa: la informacion esta en la pagina de eventos
+/catering /eventos 301
+/catering-empresas /eventos 301
+/empresas /eventos 301
