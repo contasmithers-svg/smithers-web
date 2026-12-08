@@ -1,0 +1,30 @@
+# Archivos y carpetas que NO se publican en www.smithersrestaurant.com.
+# Siguen en el repositorio (para trabajar con ellos), pero no se suben a la web.
+# Lo usa .github/workflows/deploy.yml (formato de patrones de rsync, uno por linea).
+#
+# Si anades documentacion interna, scripts o informes al repositorio,
+# anadelos tambien aqui para que no queden publicos.
+
+# Control de versiones, despliegue y herramientas
+.git/
+.github/
+.wrangler/
+.hermes/
+.gitignore
+.deployignore
+node_modules/
+__pycache__/
+
+# Scripts y documentos internos
+*.py
+*.pyc
+*.docx
+*.zip
+AUDITORIA_COMPLETA.md
+AUDITORIA_HTML.md
+BRIEF_FINAL.md
+README_SUBIDA.md
+REGISTRO_VERSIONES.md
+
+# Copias de seguridad
+smithers-web-BACKUP*/

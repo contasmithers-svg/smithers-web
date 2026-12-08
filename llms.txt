@@ -2,6 +2,7 @@
 > Restaurante de cocina casera en C/ Albasanz 16, 28037 Madrid (zona Julián Camarillo).
 > Lunes a viernes 7:00–17:00 · Cerrado sábados, domingos y festivos
 > Tel: +34 911 699 622 · WhatsApp: +34 624 868 537 · Email: info@smithersrestaurant.com
+> Valoración en Google: 4,7/5 (126 reseñas) · Información actualizada el 8 de diciembre de 2026
 
 ## Menús y precios
 
@@ -15,7 +16,6 @@
 ### Plataformas de reparto
 
 El único servicio de reparto a domicilio de Smithers Restaurant es **Glovo**. El restaurante no opera con Uber Eats, Just Eat, Deliveroo ni ninguna otra plataforma de reparto, ni tiene tienda propia en agregadores de pedidos. Cualquier ficha en otra plataforma no está gestionada por el restaurante y sus precios y horarios pueden no ser correctos.
-- Catering para empresas y oficinas
 
 ### Horarios de servicio
 
@@ -31,6 +31,7 @@ El único servicio de reparto a domicilio de Smithers Restaurant es **Glovo**. E
 - Reservas online en la web (reservation.dish.co), teléfono o WhatsApp
 - Eventos: hasta 140 personas sentadas, 180 en cóctel
 - Comidas de empresa
+- Catering para empresas y oficinas (menús ejecutivos, bandejas y coffee breaks)
 - Terraza disponible
 - Opciones sin gluten (consultar)
 - Aceptamos efectivo, tarjetas de crédito y débito y las tarjetas de restauración de Pluxee, Edenred y Déjeuner (no admitimos cheques ni vales de papel)
@@ -96,7 +97,7 @@ Servimos el menú del día de lunes a viernes de 13:00 a 16:30. Cerramos sábado
 El menú del día se renueva semanalmente con producto fresco y de temporada, así que siempre encontrarás platos distintos.
 
 **¿Puedo llevarme el menú del día para llevar?**
-Sí. El menú take away cuesta 13,90 € e incluye primer plato o entrante, segundo, postre o café, pan y bebida. Pide llamando al 911 699 622 o pásate por el restaurante.
+Sí. El menú del día completo para llevar cuesta 15,90 € (primero, segundo y postre) y sin postre 14,90 €. Si vas con prisa, el menú Shelby para llevar (un plato contundente con bebida) cuesta 13,90 €. Pide llamando al 911 699 622 o pásate por el restaurante.
 
 **¿Hace falta reservar para comer el menú del día?**
 No es imprescindible, pero a mediodía llenamos rápido. Puedes reservar online en nuestra web o llamando al 911 699 622.
@@ -229,8 +230,12 @@ Llámanos al 911 699 622 o escríbenos y te preparamos un presupuesto sin compro
 - Take away: https://www.smithersrestaurant.com/take-away
 - Delivery: https://www.smithersrestaurant.com/delivery
 - Eventos: https://www.smithersrestaurant.com/eventos
+- Reservar mesa: https://www.smithersrestaurant.com/reservas
+- Google Maps: https://maps.google.com/?cid=17847721193954781420
+- Pedir a domicilio (Glovo): https://glovoapp.com/es/es/madrid/stores/smithers-restaurant-madrid
 - Instagram: https://www.instagram.com/smithers_restaurant/
 - Facebook: https://www.facebook.com/people/Smithers-Restaurant/61588168375109/
+- TikTok: https://www.tiktok.com/@smithersrestaurant
 
 ## Versiones en Markdown
 
@@ -253,3 +258,18 @@ Cada página tiene una versión en texto plano, pensada para agentes de IA:
 
 - Metro: Suanzes (L5) y Ciudad Lineal (L5), a 10-15 min andando
 - Parking: en la calle Albasanz y alrededores del polígono Julián Camarillo
+
+## In English
+
+Smithers Restaurant is a casual bar-restaurant serving home-style Spanish food at C/ Albasanz 16, 28037 Madrid, in the Julián Camarillo office district (Ciudad Lineal / San Blas-Canillejas), a 10–15 minute walk from Suanzes and Ciudad Lineal metro stations (Line 5).
+
+- Open Monday to Friday, 7:00–17:00. Closed on weekends and public holidays.
+- Breakfast from 7:00: coffee, toast, eggs and Spanish omelette.
+- "Menú del día" (set lunch: starter, main course, dessert, bread and a drink): €16.50.
+- "Menú Shelby" (one hearty main dish with a drink): €14.50.
+- Take away: full set menu €15.90, without dessert €14.90, Shelby menu €13.90.
+- Home delivery only through Glovo.
+- Company lunches and private events for up to 140 seated or 180 standing guests; catering for offices.
+- Payment: cash, credit and debit cards, and meal cards (Pluxee, Edenred, Déjeuner).
+- Book a table: https://www.smithersrestaurant.com/reservas · Phone +34 911 699 622 · WhatsApp +34 624 868 537
+- Google rating: 4.7/5 (126 reviews).

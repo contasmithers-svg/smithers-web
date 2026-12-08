@@ -5,6 +5,15 @@
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), geolocation=(), microphone=(), payment=()
   Content-Security-Policy: default-src 'self'; script-src 'self' https://www.googletagmanager.com https://*.google-analytics.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; form-action 'self'; frame-src 'self' https://www.google.com https://reservation.dish.co; object-src 'none'; base-uri 'self'; frame-ancestors 'none'
+
+# === Copia tecnica en *.pages.dev: fuera de los buscadores ===
+# El dominio oficial es www.smithersrestaurant.com. La copia de Cloudflare en
+# pages.dev es identica y, si se indexa, compite con la web como contenido duplicado.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex
+
 # === Cache de estaticos ===
 # Fotos: cambian de vez en cuando (cartas de temporada) -> 30 dias
 /assets/img/*
@@ -57,6 +66,31 @@
 /*.md
   Content-Type: text/markdown; charset=utf-8
   Cache-Control: public, max-age=3600
+
+# Cada version .md (texto para agentes de IA) declara como original su pagina
+# HTML, para que Google y Bing no la traten como contenido duplicado.
+/carta.md
+  Link: <https://www.smithersrestaurant.com/carta>; rel="canonical"
+/menu-del-dia.md
+  Link: <https://www.smithersrestaurant.com/menu-del-dia>; rel="canonical"
+/menu-shelby.md
+  Link: <https://www.smithersrestaurant.com/menu-shelby>; rel="canonical"
+/desayunos.md
+  Link: <https://www.smithersrestaurant.com/desayunos>; rel="canonical"
+/entre-panes.md
+  Link: <https://www.smithersrestaurant.com/entre-panes>; rel="canonical"
+/take-away.md
+  Link: <https://www.smithersrestaurant.com/take-away>; rel="canonical"
+/delivery.md
+  Link: <https://www.smithersrestaurant.com/delivery>; rel="canonical"
+/reservas.md
+  Link: <https://www.smithersrestaurant.com/reservas>; rel="canonical"
+/eventos.md
+  Link: <https://www.smithersrestaurant.com/eventos>; rel="canonical"
+/aviso-legal.md
+  Link: <https://www.smithersrestaurant.com/aviso-legal>; rel="canonical"
+/privacidad.md
+  Link: <https://www.smithersrestaurant.com/privacidad>; rel="canonical"
 
 # Clave de verificacion de IndexNow: texto plano para que Bing pueda validarla
 /3e085a53eac2e7caa62e386202ebb2b6.txt

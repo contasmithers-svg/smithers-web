@@ -1,6 +1,6 @@
 # robots.txt — Smithers Restaurant
 # www.smithersrestaurant.com
-# Actualizado: agosto 2026
+# Actualizado: diciembre 2026
 #
 # Politica: el sitio es publico y queremos aparecer tanto en buscadores
 # clasicos como en respuestas de asistentes de IA.
@@ -100,18 +100,6 @@ Allow: /
 User-agent: *
 Allow: /
 Disallow: /cdn-cgi/
-# Documentacion interna y utilidades: no son contenido del restaurante
-Disallow: /AUDITORIA_COMPLETA.md
-Disallow: /AUDITORIA_HTML.md
-Disallow: /BRIEF_FINAL.md
-Disallow: /README_SUBIDA.md
-Disallow: /REGISTRO_VERSIONES.md
-Disallow: /Resenas_Smithers_GBP.docx
-Disallow: /Resenas_Smithers_GBP_con_respuestas.docx
-Disallow: /audit_links.py
-Disallow: /audit_refined.py
-Disallow: /gen_carta.py
-Disallow: /indexnow.py
 
 # === Recursos para agentes de IA ===
 # Resumen del negocio:    https://www.smithersrestaurant.com/llms.txt

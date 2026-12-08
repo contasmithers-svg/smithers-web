@@ -3,7 +3,7 @@
 # Menú del Día — Smithers Restaurant
 
 ## Descripción
-Menú completo de mediodía en Smithers Restaurant, elaborado con ingredientes frescos y de temporada. Incluye primer plato, segundo plato, postre o café, bebida y pan. Relación calidad-precio inmejorable en el corazón de Madrid.
+Menú completo de mediodía en Smithers Restaurant, elaborado con ingredientes frescos y de temporada. Incluye primer plato, segundo plato, postre o café, bebida y pan. Relación calidad-precio inmejorable en la zona de oficinas de Julián Camarillo (Madrid).
 
 ## Precio
 **16,50 €** por persona (IVA incluido)
