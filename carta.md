@@ -7,7 +7,7 @@ Carta completa de Smithers Restaurant: primeros, segundos, hamburguesas y postre
 
 ## Datos rapidos
 
-- **Horario de carta:** lunes a viernes de 13:00 a 16:30
+- **Horario de carta:** lunes a viernes de 13:00 a 16:00
 - **Para llevar:** todos los platos, llamando al 911 699 622 o en el restaurante
 
 ## Primeros

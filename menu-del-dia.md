@@ -9,7 +9,7 @@ Menú completo de mediodía en Smithers Restaurant, elaborado con ingredientes f
 **16,50 €** por persona (IVA incluido)
 
 ## Horario de servicio
-- **Lunes a viernes:** 13:00 – 16:30
+- **Lunes a viernes:** 13:00 – 16:00
 - Cerrado sábados, domingos y festivos
 
 ## Estructura del menú

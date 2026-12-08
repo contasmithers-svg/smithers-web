@@ -34,7 +34,7 @@ Pásate por el restaurante y reserva directamente con nuestro equipo.
 
 ## Horario del restaurante
 - **Lunes a viernes:** 7:00 – 17:00
-- **Servicio de comidas:** 13:00 – 16:30
+- **Servicio de comidas:** 13:00 – 16:00
 - Cerrado sábados, domingos y festivos
 
 ## Política de reservas

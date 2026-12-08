@@ -9,10 +9,10 @@ El Menú Shelby es la propuesta gastronómica más compacta y asequible de Smith
 **14,50 €** por persona (IVA incluido)
 
 ## Horario de servicio
-- **Lunes a viernes:** 13:00 – 16:30
+- **Lunes a viernes:** 13:00 – 16:00
 
 ## ¿Qué incluye?
-El Menú Shelby incluye un plato combinado o plato único, bebida y postre o café.
+El Menú Shelby incluye un plato contundente a elegir (combinado o plato único) y bebida.
 
 ### Platos principales (opciones orientativas)
 - Platos combinados (huevos, patatas, carne o pescado)

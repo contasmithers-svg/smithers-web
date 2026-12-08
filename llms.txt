@@ -20,8 +20,8 @@ El único servicio de reparto a domicilio de Smithers Restaurant es **Glovo**. E
 ### Horarios de servicio
 
 - Restaurante abierto: lunes a viernes 7:00–17:00
-- Desayunos: desde las 7:00
-- Comidas (menú del día, Shelby y carta): 13:00–16:30
+- Desayunos: de 7:00 a 12:30
+- Comidas (menú del día, Shelby y carta): 13:00–16:00
 - Bocadillos, montados y hamburguesas: 7:00–16:30
 - Recogida de take away: 12:30–16:30
 - Delivery por Glovo: 12:00–16:30
@@ -40,7 +40,7 @@ El único servicio de reparto a domicilio de Smithers Restaurant es **Glovo**. E
 ## Preguntas frecuentes
 
 **¿A qué hora abren para desayunar en Albasanz?**
-Abrimos de lunes a viernes a las 7:00 am. Servimos desayunos hasta las 12:00. Estamos en C/ Albasanz 16, 28037 Madrid.
+Abrimos de lunes a viernes a las 7:00 am. Servimos desayunos hasta las 12:30. Estamos en C/ Albasanz 16, 28037 Madrid.
 
 **¿Cuánto cuesta el menú del día?**
 El menú del día cuesta 16,50€ e incluye primero, segundo, postre, pan y bebida. También tenemos el Menú Shelby por 14,50€ (plato contundente + bebida).
@@ -91,7 +91,7 @@ Puedes pedir delivery a través de Glovo. Busca 'Smithers Restaurant Madrid' en 
 El menú del día cuesta 16,50 € por persona, IVA incluido. Incluye primer plato, segundo plato, postre o café, pan y bebida.
 
 **¿Qué horario tiene el menú del día?**
-Servimos el menú del día de lunes a viernes de 13:00 a 16:30. Cerramos sábados, domingos y festivos.
+Servimos el menú del día de lunes a viernes de 13:00 a 16:00. Cerramos sábados, domingos y festivos.
 
 **¿Cada cuánto cambia el menú del día?**
 El menú del día se renueva semanalmente con producto fresco y de temporada, así que siempre encontrarás platos distintos.
@@ -106,7 +106,7 @@ No es imprescindible, pero a mediodía llenamos rápido. Puedes reservar online 
 Puedes pagar el menú con las tarjetas de restauración de Pluxee, Edenred y Déjeuner, además de efectivo y tarjetas de crédito y débito. Los cheques o vales de papel no los admitimos.
 
 **¿Qué es el menú Shelby?**
-Es nuestra propuesta más compacta: un plato contundente con bebida y postre o café, pensado para quien tiene menos tiempo pero no quiere renunciar a comer bien.
+Es nuestra propuesta más compacta: un plato contundente con bebida, pensado para quien tiene menos tiempo pero no quiere renunciar a comer bien.
 
 **¿Cuánto cuesta el menú Shelby?**
 El menú Shelby cuesta 14,50 € por persona, IVA incluido.
@@ -115,7 +115,7 @@ El menú Shelby cuesta 14,50 € por persona, IVA incluido.
 El menú del día (16,50 €) incluye primer plato y segundo. El Shelby (14,50 €) es un plato único o combinado, más rápido y algo más económico.
 
 **¿Cuál es el horario del menú Shelby?**
-De lunes a viernes de 13:00 a 16:30.
+De lunes a viernes de 13:00 a 16:00.
 
 **¿Se puede pedir el menú Shelby para llevar?**
 Sí, puedes pedirlo para llevar llamando al 911 699 622 o en el propio restaurante.
@@ -127,7 +127,7 @@ Cocina casera española con toques de fuera: arroces, guisos, pescados, carnes a
 Sí, todos los platos de la carta están disponibles también para llevar. Llama al 911 699 622 o pásate por el restaurante.
 
 **¿Qué horario tiene la carta?**
-Servimos carta de lunes a viernes de 13:00 a 16:30. El restaurante abre de 7:00 a 17:00.
+Servimos carta de lunes a viernes de 13:00 a 16:00. El restaurante abre de 7:00 a 17:00.
 
 **¿Tenéis opciones sin gluten o vegetarianas?**
 Sí, tenemos platos vegetarianos y opciones sin gluten. Avísanos al pedir y te indicamos los platos disponibles.
@@ -196,7 +196,7 @@ Mantenemos la reserva durante 15 minutos pasada la hora acordada. Si vas a llega
 Sí. Para grupos de más de 8 personas te recomendamos reservar con al menos 24 horas de antelación. Para grupos mayores o eventos, consulta nuestra página de eventos.
 
 **¿Cuál es el horario para reservar?**
-Abrimos de lunes a viernes de 7:00 a 17:00, con servicio de comidas de 13:00 a 16:30. Cerramos sábados, domingos y festivos.
+Abrimos de lunes a viernes de 7:00 a 17:00, con servicio de comidas de 13:00 a 16:00. Cerramos sábados, domingos y festivos.
 
 **¿Hay aparcamiento cerca del restaurante?**
 Sí, hay aparcamiento en la calle Albasanz y en las calles del polígono Julián Camarillo, además de parking público cerca.
@@ -264,7 +264,7 @@ Cada página tiene una versión en texto plano, pensada para agentes de IA:
 Smithers Restaurant is a casual bar-restaurant serving home-style Spanish food at C/ Albasanz 16, 28037 Madrid, in the Julián Camarillo office district (Ciudad Lineal / San Blas-Canillejas), a 10–15 minute walk from Suanzes and Ciudad Lineal metro stations (Line 5).
 
 - Open Monday to Friday, 7:00–17:00. Closed on weekends and public holidays.
-- Breakfast from 7:00: coffee, toast, eggs and Spanish omelette.
+- Breakfast 7:00–12:30: coffee, toast, eggs and Spanish omelette. Lunch is served 13:00–16:00.
 - "Menú del día" (set lunch: starter, main course, dessert, bread and a drink): €16.50.
 - "Menú Shelby" (one hearty main dish with a drink): €14.50.
 - Take away: full set menu €15.90, without dessert €14.90, Shelby menu €13.90.
